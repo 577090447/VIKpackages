@@ -1,15 +1,38 @@
-# 高质量<免费>交流群
 
-[IPQ技术讨论群](https://qm.qq.com/q/v7nMhzB4oU)
+# ========== OAF / 应用过滤 ==========
+CONFIG_PACKAGE_oaf=y
+CONFIG_PACKAGE_appfilter=y
+CONFIG_PACKAGE_luci-app-oaf=y
 
-# 高质量<付费>中转站
+# ========== 集客AC / 网络控制 ==========
+CONFIG_PACKAGE_gecoosac=y
+CONFIG_PACKAGE_luci-app-gecoosac=y
 
-[Krill-Code](https://www.krill-code.com/register?invite=959NHQCZGT)
+# ========== UPnP  ==========
+CONFIG_PACKAGE_luci-app-upnp=y
+CONFIG_PACKAGE_miniupnpd=y
 
-# imm-packages · AI Edition
 
-这是一个个人自用的 OpenWrt/ImmortalWrt 插件分享仓库。插件以实际使用需求为导向，并借助 AI 完成维护、适配、审计和自动化，因此统一标记为 **AI Edition**。
+# ========== 主题 / Maofan 系列 ==========
+CONFIG_PACKAGE_maofan-data=y
+CONFIG_PACKAGE_maofan-stun=y
+CONFIG_PACKAGE_luci-app-maofan=y
+CONFIG_PACKAGE_luci-theme-maofan=y
+CONFIG_PACKAGE_nlbwmon=y
 
+# ========== 磁盘 / 文件 / 唤醒 ==========
+CONFIG_PACKAGE_luci-app-diskmanager=y
+CONFIG_PACKAGE_luci-app-harbor-file=y
+CONFIG_PACKAGE_luci-app-wolultra=y
+#  雅典娜专用led
+CONFIG_PACKAGE_athena-led=y
+CONFIG_PACKAGE_luci-app-athena-led=y
+
+#  luci-app-zwrt-turboacc
+CONFIG_PACKAGE_luci-app-zwrt-turboacc=y
+CONFIG_PACKAGE_kmod-nft-offload=y
+CONFIG_PACKAGE_kmod-nft-fullcone=y
+CONFIG_PACKAGE_kmod-tcp-bbr=y
 ## 软件包下载
 
 - [ARM64 软件包](https://github.com/VIKINGYFY/packages/releases/tag/apk-packages-arm64)
