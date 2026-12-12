@@ -1,35 +1,39 @@
+# ========== åŸºç¡€ä¾èµ– ==========
+CONFIG_PACKAGE_luci=y
+CONFIG_PACKAGE_luci-compat=y
 
-# ========== OAF / Ó¦ÓÃ¹ıÂË ==========
+# ========== OAF / åº”ç”¨è¿‡æ»¤ ==========
 CONFIG_PACKAGE_oaf=y
 CONFIG_PACKAGE_appfilter=y
+CONFIG_PACKAGE_open-app-filter=y
 CONFIG_PACKAGE_luci-app-oaf=y
 
-# ========== ¼¯¿ÍAC / ÍøÂç¿ØÖÆ ==========
+# ========== é›†å®¢AC / ç½‘ç»œæ§åˆ¶ ==========
 CONFIG_PACKAGE_gecoosac=y
 CONFIG_PACKAGE_luci-app-gecoosac=y
-
-# ========== UPnP  ==========
-CONFIG_PACKAGE_luci-app-upnp=y
-CONFIG_PACKAGE_miniupnpd=y
-
-
-# ========== Ö÷Ìâ / Maofan ÏµÁĞ ==========
-CONFIG_PACKAGE_maofan-data=y
-CONFIG_PACKAGE_maofan-stun=y
-CONFIG_PACKAGE_luci-app-maofan=y
-CONFIG_PACKAGE_luci-theme-maofan=y
-CONFIG_PACKAGE_nlbwmon=y
-
-# ========== ´ÅÅÌ / ÎÄ¼ş / »½ĞÑ ==========
-CONFIG_PACKAGE_luci-app-diskmanager=y
-CONFIG_PACKAGE_luci-app-harbor-file=y
-CONFIG_PACKAGE_luci-app-wolultra=y
-#  ÑÅµäÄÈ×¨ÓÃled
+CONFIG_PACKAGE_axonhub=y
+CONFIG_PACKAGE_luci-app-axonhub=y
 CONFIG_PACKAGE_athena-led=y
 CONFIG_PACKAGE_luci-app-athena-led=y
 
-#  luci-app-zwrt-turboacc
+# ========== åŠ é€Ÿ / UPnP / ä»£ç† ==========
 CONFIG_PACKAGE_luci-app-zwrt-turboacc=y
 CONFIG_PACKAGE_kmod-nft-offload=y
-CONFIG_PACKAGE_kmod-nft-fullcone=y
+# CONFIG_PACKAGE_kmod-nft-fullcone is not set   â† å…³é”®ï¼å¿…é¡»ç¦ç”¨
 CONFIG_PACKAGE_kmod-tcp-bbr=y
+CONFIG_PACKAGE_luci-app-upnp=y
+CONFIG_PACKAGE_miniupnpd=y
+CONFIG_PACKAGE_luci-app-homeproxy=y
+CONFIG_PACKAGE_sing-box=y
+
+# ========== ä¸»é¢˜ / Maofan ç³»åˆ— ==========
+CONFIG_PACKAGE_luci-theme-maofan=y
+CONFIG_PACKAGE_luci-app-maofan=y
+CONFIG_PACKAGE_maofan-data=y
+CONFIG_PACKAGE_maofan-stun=y
+CONFIG_PACKAGE_nlbwmon=y
+
+# ========== ç£ç›˜ / æ–‡ä»¶ / å”¤é†’ ==========
+CONFIG_PACKAGE_luci-app-diskmanager=y
+CONFIG_PACKAGE_luci-app-harbor-file=y
+CONFIG_PACKAGE_luci-app-wolultra=y
