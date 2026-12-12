@@ -1,0 +1,35 @@
+
+# ========== OAF / 应用过滤 ==========
+CONFIG_PACKAGE_oaf=y
+CONFIG_PACKAGE_appfilter=y
+CONFIG_PACKAGE_luci-app-oaf=y
+
+# ========== 集客AC / 网络控制 ==========
+CONFIG_PACKAGE_gecoosac=y
+CONFIG_PACKAGE_luci-app-gecoosac=y
+
+# ========== UPnP  ==========
+CONFIG_PACKAGE_luci-app-upnp=y
+CONFIG_PACKAGE_miniupnpd=y
+
+
+# ========== 主题 / Maofan 系列 ==========
+CONFIG_PACKAGE_maofan-data=y
+CONFIG_PACKAGE_maofan-stun=y
+CONFIG_PACKAGE_luci-app-maofan=y
+CONFIG_PACKAGE_luci-theme-maofan=y
+CONFIG_PACKAGE_nlbwmon=y
+
+# ========== 磁盘 / 文件 / 唤醒 ==========
+CONFIG_PACKAGE_luci-app-diskmanager=y
+CONFIG_PACKAGE_luci-app-harbor-file=y
+CONFIG_PACKAGE_luci-app-wolultra=y
+#  雅典娜专用led
+CONFIG_PACKAGE_athena-led=y
+CONFIG_PACKAGE_luci-app-athena-led=y
+
+#  luci-app-zwrt-turboacc
+CONFIG_PACKAGE_luci-app-zwrt-turboacc=y
+CONFIG_PACKAGE_kmod-nft-offload=y
+CONFIG_PACKAGE_kmod-nft-fullcone=y
+CONFIG_PACKAGE_kmod-tcp-bbr=y
